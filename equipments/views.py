@@ -13,7 +13,7 @@ def equipments(request):
 
 def details(request, id):
     myequipment = Equipment.objects.get(id=id)
-    template = loader.get_template('details.html')
+    template = loader.get_template('details_2.html')
     context = {
         'myequipment': myequipment
     }
@@ -24,7 +24,7 @@ def main(request):
     return HttpResponse(template.render())
 
 def add(request):
-    template = loader.get_template('add.html')
+    template = loader.get_template('add_2.html')
     return HttpResponse(template.render({}, request))
 
 def addrecord(request):
@@ -42,7 +42,7 @@ def delete(request, id):
 
 def update(request, id):
     myequipment = Equipment.objects.get(id=id)
-    template = loader.get_template('update.html')
+    template = loader.get_template('update_2.html')
     context = {
         'myequipment': myequipment,
     }
