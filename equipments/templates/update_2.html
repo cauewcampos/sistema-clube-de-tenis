@@ -23,7 +23,7 @@
             <input type="number" name="number" value="{{ myequipment.register_number }}">
             <br><br>
             Register date:<br>
-            <input type="date" name="date" value="{{ myequipment.register_date }}">
+            <input type="date" name="date" value="{{ myequipment.register_date|date:'Y-m-d' }}">
             <br><br>
             <input type="submit" value="Submit">
         </form>
